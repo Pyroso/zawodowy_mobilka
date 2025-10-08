@@ -1,0 +1,4 @@
+System Operacyjny: MacOS Tahoe 26.0
+Środowiska programistyczne: Android Studio, PyCharm
+Emulator dla aplikacji mobilnej: Medium Phone API 36.0
+Użyte języki programowania: Java, Python
